@@ -56,4 +56,4 @@ Se quiser conversar sobre projetos, oportunidades ou parcerias, é só mandar um
 
 ## Estatísticas do GitHub
 
-![Estatísticas de Gabriel Marques](https://github-readme-stats.vercel.app/api?username=gabrielmarques&show_icons=true&theme=dracula)
+![Estatísticas de Gabriel Marques](https://github-readme-stats.vercel.app/api?username=gabrielmrques&show_icons=true&theme=dracula)
